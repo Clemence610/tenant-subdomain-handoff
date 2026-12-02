@@ -1,0 +1,13 @@
+[project]
+name = "tenant-subdomain-handoff"
+version = "0.1.0"
+description = "Provision marketplace tenant hostnames and signed asset handoff."
+requires-python = ">=3.11"
+dependencies = ["requests>=2.31"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
